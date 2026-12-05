@@ -1,7 +1,7 @@
 format = "1"
 registry = "gp-registry"
-signed = "2026-12-04T06:31:26Z"
-expires = "2026-12-11T06:31:26Z"
+signed = "2026-12-05T17:39:31Z"
+expires = "2026-12-12T17:39:31Z"
 
 [[line]]
 package = "lex00/turnips"
