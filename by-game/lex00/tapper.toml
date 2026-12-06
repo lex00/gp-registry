@@ -1,7 +1,7 @@
 format = "1"
 registry = "gp-registry"
-signed = "2026-12-06T06:49:51Z"
-expires = "2026-12-13T06:49:51Z"
+signed = "2026-12-06T06:52:58Z"
+expires = "2026-12-13T06:52:58Z"
 
 [[line]]
 package = "lex00/last-call"
