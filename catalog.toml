@@ -1,7 +1,7 @@
 format = "1"
 registry = "gp-registry"
-signed = "2026-12-06T06:40:04Z"
-expires = "2026-12-13T06:40:04Z"
+signed = "2026-12-06T06:49:51Z"
+expires = "2026-12-13T06:49:51Z"
 
 [[package]]
 name = "lex00/donkey-kong"
@@ -15,8 +15,8 @@ for_games = []
 name = "lex00/last-call"
 kind = "content"
 title = "Last Call"
-latest = "0.3.1"
-id = "144f545b10a8c961c44e7d99f6eb5be39e84a1b268091c182a075083e9950b10"
+latest = "0.3.2"
+id = "7e43e688399e7211a0430a6d6334640d703f2e0ee7a584ff1652091fdd1c0b9f"
 for_games = ["lex00/tapper"]
 
 [[package]]
