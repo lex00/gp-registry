@@ -1,7 +1,7 @@
 format = "1"
 registry = "gp-registry"
-signed = "2026-12-06T06:39:15Z"
-expires = "2026-12-13T06:39:15Z"
+signed = "2026-12-06T06:40:04Z"
+expires = "2026-12-13T06:40:04Z"
 
 [[yank]]
 name = "lex00/neon-shift"
