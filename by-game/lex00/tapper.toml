@@ -1,7 +1,7 @@
 format = "1"
 registry = "gp-registry"
-signed = "2026-12-08T17:42:29Z"
-expires = "2026-12-15T17:42:29Z"
+signed = "2026-12-08T18:00:50Z"
+expires = "2026-12-15T18:00:50Z"
 
 [[line]]
 package = "lex00/last-call"
@@ -79,4 +79,10 @@ title = "Last Call"
 package = "lex00/last-call"
 version = "0.3.6"
 id = "422320f86c7c87c72e139377cd8bd36dcf715ed22ccf4083bc4f3f24d7e30578"
+title = "Last Call"
+
+[[line]]
+package = "lex00/last-call"
+version = "0.3.7"
+id = "54f324a30615a18f3c88fbc005554507c9661247a22cda71f35b3913fa8c7895"
 title = "Last Call"
