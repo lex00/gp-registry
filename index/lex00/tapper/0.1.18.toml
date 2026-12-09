@@ -1,0 +1,10 @@
+format = "1"
+name = "lex00/tapper"
+version = "0.1.18"
+id = "1035eb1e29bbaae543c0da9ad48036a94dae61b97a32d41febc6b8a6f0499961"
+kind = "game"
+title = "Tapper"
+size = 15251670
+published = "2026-12-09T19:01:54Z"
+signer = ""
+for_games = []
