@@ -1,0 +1,10 @@
+format = "1"
+name = "lex00/last-call"
+version = "0.3.18"
+id = "4115e989a2485d40ad2d5dd7224a8c61dded9fb2274d21e27d1c780d5fd8127c"
+kind = "content"
+title = "Last Call"
+size = 295030652
+published = "2026-12-15T05:33:45Z"
+signer = ""
+for_games = ["lex00/tapper"]
